@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f3">
+  <meta name="description" content="NarraNote privacy policy, effective 4 December 2026. Offline transcription, optional online audio processing, advertising, and data controls.">
+  <title>Privacy Policy — NarraNote</title>
+  <style>
+    :root{color-scheme:light;--ink:#242422;--muted:#73716c;--bone:#f7f6f3;--paper:#fff;--line:#e7e5e0;--blue:#e1f3fe;--blue-ink:#1f6c9f}*{box-sizing:border-box}body{margin:0;background:var(--bone);color:var(--ink);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.7}.shell{width:min(860px,calc(100% - 40px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}.nav a{color:var(--muted);text-decoration:none}.hero{padding:88px 0 44px}.tag{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--blue);color:var(--blue-ink);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.025em}h1{font-size:clamp(44px,7vw,70px);line-height:1.04;margin:24px 0 18px}h2{font-size:30px;margin:52px 0 12px}h3{font-size:21px;margin:30px 0 8px}p,li{color:#44433f}.summary{font-size:20px;color:var(--muted);max-width:700px}.policy{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:clamp(24px,6vw,58px);margin-bottom:80px}.policy a{color:var(--blue-ink)}ul{padding-left:22px}.footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <nav class="nav"><strong>NarraNote</strong><a href="../index.html">Back to app overview</a></nav>
+    <header class="hero"><span class="tag">Effective 4 December 2026</span><h1>Privacy policy</h1><p class="summary">NarraNote is built so that your data stays yours. By default, everything runs on your phone and we never see your recordings or transcripts. You choose where transcription happens: offline on your device, or optional online processing with your own provider.</p></header>
+    <article class="policy">
+      <h2>1. Information handled by NarraNote</h2>
+      <p><strong>We collect nothing ourselves.</strong> NarraNote has no servers and no user accounts. We never receive your audio, transcripts, or notes. The application id on Google Play remains <code>com.vocatim.app</code>.</p>
+
+      <h3>On your device (default)</h3>
+      <p>Audio recordings, transcripts, notes, local AI summaries, speaker labels, attachments, and search data are processed and stored only on your device, in the app's private storage. They never leave your phone unless you explicitly share, export, back them up, use online transcription, or enable optional Cloud AI.</p>
+      <p>Speech recognition runs entirely on-device using the Whisper model unless you turn on optional cloud transcription. The built-in AI summary tool also runs on-device when you use a downloaded local model. No audio or text is sent to us.</p>
+      <p>Optional encrypted backup and restore writes an AES-256 encrypted file, protected by a password you set, to a folder you choose (for example Google Drive or local storage). We do not receive backup files or passwords. Audio files and API keys are not included in backups — only transcript text, titles, and settings.</p>
+      <p>Android Auto Backup (the system feature that copies app data to your Google account) is limited to non-sensitive app settings. Recordings, transcripts, backup passwords, API keys, and purchase entitlements are excluded, so they are never uploaded to Google's servers by the app. Moving transcripts to a new device is done with the encrypted backup above, on purpose and under your control.</p>
+
+      <h3>Advertising in the free version</h3>
+      <p>Ads are the exception, and they are not ours. The free version shows ads served by Google AdMob. To provide, measure, secure, and limit ads, the Google Mobile Ads SDK running inside the app may collect or share device and usage information — including your device's advertising ID when available, approximate location derived from your IP address, app and advertising interactions, and diagnostics — and sends it to Google. This happens inside the app, on Google's terms, not ours. We do not receive that data, and we do not receive recordings, transcript text, or notes through AdMob. Google explains what it collects here: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+      <p>In regions where consent is required, you are asked before any personalised ad is served, and declining is respected. Available ad privacy choices can be reopened from NarraNote Settings.</p>
+      <p>Buying <strong>Remove ads</strong> stops this entirely: no ads load, and the ads SDK makes no further requests after Google Play confirms the entitlement. Owning the retired <strong>Vocatim Lifetime</strong> product has the same effect. Every feature of NarraNote — transcription, AI summaries, meeting minutes, exports, backups — stays free. The only thing the purchase changes is that ads stop.</p>
+
+      <h3>Google Play Billing</h3>
+      <p>Google Play processes Remove ads purchases. NarraNote receives the purchase status and product identifier needed to grant the ad-free entitlement. We do not receive payment card details or other personal information from the transaction.</p>
+
+      <h3>Optional cloud transcription (Bring Your Own Key)</h3>
+      <p>Transcription runs on your device by default. You can switch to a cloud engine in Settings → Transcription model → Cloud engine. It is off unless you turn it on, and it needs the API key you configured under Cloud AI.</p>
+      <p>When it is on, and only for the recordings you transcribe while it is on, your audio is uploaded to the provider you configured (for example Groq or OpenAI) over HTTPS, compressed, and may be divided into segments for long recordings. The provider receives the audio, your API authentication, selected model and language options, and ordinary network metadata such as your IP address. A local copy remains on your device — uploading is a copy, not a move. The screen says “Uploading audio…” while this is happening, so it is never silent.</p>
+      <p>We never receive the audio, the transcript, or your key. The upload goes straight from your phone to your provider. Online processing requires internet access and is governed by the selected provider's terms, privacy policy, retention settings, quotas, and charges. An in-app Remove ads purchase does not pay for provider usage. Review <a href="https://groq.com/privacy-policy/">Groq's privacy policy</a> or <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a> before sending audio. Do not assume that online audio stays only on your device. Switch back to an on-device model at any time and nothing leaves the device again.</p>
+      <p>Online transcription settings and API keys are stored in the app's private secrets storage, excluded from Android backup and NarraNote encrypted backups, and can be cleared in Settings. API keys are sent only to the selected provider to authorize its requests, not to the NarraNote developer.</p>
+
+      <h3>Optional Cloud AI for transcript text (Bring Your Own Key)</h3>
+      <p>Cloud AI is off by default and entirely optional. If you enter your own API key and provider in Settings, NarraNote can send only the transcript text you select (for example for a summary, question, or translation) directly from your device to the provider you configured, such as OpenAI, MiniMax, DeepSeek, or Groq. Your use is governed by that provider's privacy policy.</p>
+      <ul>
+        <li>Your API key is stored only in the app's private storage on your device.</li>
+        <li>NarraNote never sends your API key, audio, or transcript text to us.</li>
+        <li>We have no access to data sent between your device and your chosen provider.</li>
+        <li>You can remove your key at any time in Settings → Cloud AI → Clear.</li>
+        <li>Cloud AI settings are excluded from encrypted backups and from Android Auto Backup.</li>
+      </ul>
+      <p>If you do not configure Cloud AI, no transcript or audio data is sent to any third-party AI service.</p>
+
+      <h3>Internet access and model downloads</h3>
+      <p>Internet is used only for:</p>
+      <ol>
+        <li>Downloading speech or local AI model files you select, including speech models from Hugging Face on first use. The host receives ordinary network information such as your IP address and request metadata. Recordings and transcripts are not included in model download requests.</li>
+        <li>Ads, in the free version — see above. Removed permanently by the one-time purchase or a retired Lifetime entitlement.</li>
+        <li>Optional cloud transcription, only if you turn it on in Settings.</li>
+        <li>Google Play Billing when you choose to buy Remove ads.</li>
+        <li>Optional Cloud AI (Bring Your Own Key), only if you turn this on in Settings.</li>
+      </ol>
+
+      <h2>2. Permissions</h2>
+      <ul>
+        <li><strong>Microphone</strong> — to record audio, only while you use the record feature.</li>
+        <li><strong>Notifications</strong> — to show recording, transcription, and summary progress.</li>
+        <li><strong>Advertising ID</strong> — used by Google Mobile Ads for advertising purposes when available, as described above. Buying Remove ads, or owning the retired Lifetime product, stops further ad requests.</li>
+        <li><strong>Biometric or device credential</strong> (optional) — only if you enable app or note locking in Settings.</li>
+      </ul>
+
+      <h2>3. Retention and deletion</h2>
+      <p>NarraNote stores content on your device until you delete it. Deleting a transcript in the app permanently removes its stored transcript and associated audio after it leaves Trash. Clearing online transcription or Cloud AI settings removes the respective provider configuration and API key. Uninstalling the app removes all app data from your device according to Android's uninstall behavior.</p>
+      <p>Exported files and backups in destinations you chose must be deleted separately. Google and online processing providers retain data according to their own policies and your provider account settings. Deleting a recording or clearing a key in NarraNote does not request deletion from a provider. We cannot delete data held directly by those third parties; use their privacy controls or contact them.</p>
+
+      <h2>4. Security</h2>
+      <p>NarraNote uses Android private storage, optional device authentication, optional screenshot blocking, and password-protected AES-256 encrypted backups. These backups include transcript text, titles, and settings, not audio files or API keys. Online transcription uses HTTPS to the supported provider. No storage or transmission method is guaranteed to be completely secure.</p>
+
+      <h2>5. Children</h2>
+      <p>NarraNote is not directed to children under 13. NarraNote itself does not collect data from anyone, including children. The free version serves ads through Google AdMob, which does collect the advertising data described above; the paid version serves no ads at all. If you believe a child has provided information to an advertising or Cloud AI provider through NarraNote, contact us and the relevant provider.</p>
+
+      <h2>6. Changes</h2>
+      <p>If this policy changes, the update will be reflected in this document and, when appropriate, noted in the app before it takes effect. The effective date above identifies the latest version.</p>
+
+      <h2>7. Contact</h2>
+      <p>Questions about this policy: <a href="mailto:fajar.mreza@gmail.com">fajar.mreza@gmail.com</a></p>
+    </article>
+    <footer class="footer">NarraNote by F7 Developer</footer>
+  </main>
+</body>
+</html>
